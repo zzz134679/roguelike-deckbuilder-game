@@ -1,8 +1,8 @@
 # 烬塔牌组 · Ember Spire Deckbuilder
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-ff7a3c)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
-[![make.fun](https://img.shields.io/badge/make.fun-roguelike_deckbuilder-4fc3f7)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
-[![make.fun](https://img.shields.io/badge/make.fun-top_50_share_%24100-f2b544)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/zzz134679/roguelike-deckbuilder-game/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/zzz134679/roguelike-deckbuilder-game/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 
 原创 roguelike 牌组构筑游戏：带上一副旧牌，爬上八层烬塔，击败守塔者。
 为 [make.fun「Make the best roguelike deckbuilder game」](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600) 而作。
